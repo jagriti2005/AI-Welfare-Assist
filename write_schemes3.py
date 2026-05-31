@@ -23,7 +23,7 @@ export default function Schemes() {
   }, [level])
 
   const openLink = (url) => {
-    window.open(url, "_blank")
+    window.open(url, "_blank", "noopener,noreferrer")
   }
 
   if (loading) {
@@ -125,7 +125,7 @@ export default function Schemes() {
   }, [level])
 
   const openLink = (url) => {
-    window.open(url, "_blank")
+    window.open(url, "_blank", "noopener,noreferrer")
   }
 
   if (loading) {
