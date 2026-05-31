@@ -175,7 +175,7 @@ export default function Schemes() {
                 )}
 
                 <button
-                  onClick={() => window.open(scheme.apply_link, '_blank')}
+                  onClick={() => window.open(scheme.apply_link, '_blank', 'noopener,noreferrer')}
                   className="btn btn--primary btn--block"
                   style={{ fontSize:'14.5px' }}
                 >
