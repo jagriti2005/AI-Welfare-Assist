@@ -319,7 +319,8 @@ You should see: `Starting AI Welfare Assist API — 16 schemes loaded`
 Open a **new terminal**:
 
 ```bash
-cd frontend
+# FIX: Navigate into the project root first, then into the frontend directory
+cd ai-welfare-assist/frontend
 
 # Install Node dependencies
 npm install
