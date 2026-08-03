@@ -19,7 +19,7 @@ function quantile() {
     return scale;
   }
   function scale(x) {
-    return x == null || isNaN(x = +x) ? unknown : range[(0, _index.bisect)(thresholds, x)];
+    return x == null || Number.isNaN(x = +x) ? unknown : range[(0, _index.bisect)(thresholds, x)];
   }
   scale.invertExtent = function (y) {
     var i = range.indexOf(y);
