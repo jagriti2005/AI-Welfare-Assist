@@ -225,7 +225,7 @@ function _default() {
     return arguments.length ? (cornerRadius = typeof _ === "function" ? _ : (0, _constant.default)(+_), arc) : cornerRadius;
   };
   arc.padRadius = function (_) {
-    return arguments.length ? (padRadius = _ == null ? null : typeof _ === "function" ? _ : (0, _constant.default)(+_), arc) : padRadius;
+    return arguments.length ? (padRadius = _ === null ? null : typeof _ === "function" ? _ : (0, _constant.default)(+_), arc) : padRadius;
   };
   arc.startAngle = function (_) {
     return arguments.length ? (startAngle = typeof _ === "function" ? _ : (0, _constant.default)(+_), arc) : startAngle;
