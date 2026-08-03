@@ -19,7 +19,7 @@ function identity(x) {
 function normalize(a, b) {
   return (b -= a = +a) ? function (x) {
     return (x - a) / b;
-  } : (0, _constant.default)(isNaN(b) ? NaN : 0.5);
+  } : (0, _constant.default)(Number.isNaN(b) ? NaN : 0.5);
 }
 function clamper(a, b) {
   var t;
