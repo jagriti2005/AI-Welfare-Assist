@@ -46,7 +46,7 @@ function _default() {
     return arguments.length ? (value = typeof _ === "function" ? _ : (0, _constant.default)(+_), stack) : value;
   };
   stack.order = function (_) {
-    return arguments.length ? (order = _ == null ? _none2.default : typeof _ === "function" ? _ : (0, _constant.default)(Array.from(_)), stack) : order;
+    return arguments.length ? (order = _ === null ? _none2.default : typeof _ === "function" ? _ : (0, _constant.default)(Array.from(_)), stack) : order;
   };
   stack.offset = function (_) {
     return arguments.length ? (offset = _ == null ? _none.default : _, stack) : offset;
