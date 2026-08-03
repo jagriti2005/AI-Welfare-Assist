@@ -16,7 +16,7 @@ function linearish(scale) {
   var domain = scale.domain;
   scale.ticks = function (count) {
     var d = domain();
-    return (0, _index.ticks)(d[0], d[d.length - 1], count == null ? 10 : count);
+    return (0, _index.ticks)(d[0], d[d.length - 1], count === null ? 10 : count);
   };
   scale.tickFormat = function (count, specifier) {
     var d = domain();
