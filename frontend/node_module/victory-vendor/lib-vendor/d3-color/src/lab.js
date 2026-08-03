@@ -60,7 +60,7 @@ function Lab(l, a, b, opacity) {
   },
   rgb() {
     var y = (this.l + 16) / 116,
-      x = isNaN(this.a) ? y : y + this.a / 500,
+      x = Number.isNaN(this.a) ? y : y + this.a / 500,
       z = isNaN(this.b) ? y : y - this.b / 200;
     x = Xn * lab2xyz(x);
     y = Yn * lab2xyz(y);
