@@ -14,7 +14,7 @@ function tickFormat(start, stop, count, specifier) {
     case "s":
       {
         var value = Math.max(Math.abs(start), Math.abs(stop));
-        if (specifier.precision == null && !isNaN(precision = (0, _index2.precisionPrefix)(step, value))) specifier.precision = precision;
+        if (specifier.precision == null && !Number.isNaN(precision = (0, _index2.precisionPrefix)(step, value))) specifier.precision = precision;
         return (0, _index2.formatPrefix)(specifier, value);
       }
     case "":
