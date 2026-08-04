@@ -22,7 +22,7 @@ function radial() {
     unknown;
   function scale(x) {
     var y = unsquare(squared(x));
-    return isNaN(y) ? unknown : round ? Math.round(y) : y;
+    return Number.isNaN(y) ? unknown : round ? Math.round(y) : y;
   }
   scale.invert = function (y) {
     return squared.invert(square(y));
