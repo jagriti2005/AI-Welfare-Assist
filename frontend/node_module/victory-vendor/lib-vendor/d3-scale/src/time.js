@@ -42,7 +42,7 @@ function calendar(ticks, tickInterval, year, month, week, day, hour, minute, sec
   };
   scale.ticks = function (interval) {
     var d = domain();
-    return ticks(d[0], d[d.length - 1], interval == null ? 10 : interval);
+    return ticks(d[0], d[d.length - 1], interval === null ? 10 : interval);
   };
   scale.tickFormat = function (count, specifier) {
     return specifier == null ? tickFormat : format(specifier);
