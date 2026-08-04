@@ -37,7 +37,7 @@ Timer.prototype = timer.prototype = {
   constructor: Timer,
   restart: function (callback, delay, time) {
     if (typeof callback !== "function") throw new TypeError("callback is not a function");
-    time = (time == null ? now() : +time) + (delay == null ? 0 : +delay);
+    time = (time === null ? now() : +time) + (delay == null ? 0 : +delay);
     if (!this._next && taskTail !== this) {
       if (taskTail) taskTail._next = this;else taskHead = this;
       taskTail = this;
