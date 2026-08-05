@@ -9,7 +9,7 @@ var _index2 = require("../../../lib-vendor/d3-format/src/index.js");
 function tickFormat(start, stop, count, specifier) {
   var step = (0, _index.tickStep)(start, stop, count),
     precision;
-  specifier = (0, _index2.formatSpecifier)(specifier == null ? ",f" : specifier);
+  specifier = (0, _index2.formatSpecifier)(specifier === null ? ",f" : specifier);
   switch (specifier.type) {
     case "s":
       {
