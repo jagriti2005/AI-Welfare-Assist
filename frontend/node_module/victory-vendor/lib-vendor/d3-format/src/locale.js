@@ -78,7 +78,7 @@ function _default(locale) {
         var valueNegative = value < 0 || 1 / value < 0;
 
         // Perform the initial formatting.
-        value = isNaN(value) ? nan : formatType(Math.abs(value), precision);
+        value = Number.isNaN(value) ? nan : formatType(Math.abs(value), precision);
 
         // Trim insignificant zeros.
         if (trim) value = (0, _formatTrim.default)(value);
