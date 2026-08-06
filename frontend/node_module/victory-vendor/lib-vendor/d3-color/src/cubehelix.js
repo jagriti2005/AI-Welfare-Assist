@@ -51,7 +51,7 @@ function Cubehelix(h, s, l, opacity) {
     return new Cubehelix(this.h, this.s, this.l * k, this.opacity);
   },
   rgb() {
-    var h = isNaN(this.h) ? 0 : (this.h + 120) * _math.radians,
+    var h = Number.isNaN(this.h) ? 0 : (this.h + 120) * _math.radians,
       l = +this.l,
       a = isNaN(this.s) ? 0 : this.s * l * (1 - l),
       cosh = Math.cos(h),
