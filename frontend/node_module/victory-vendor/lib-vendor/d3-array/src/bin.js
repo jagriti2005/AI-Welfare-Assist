@@ -54,7 +54,7 @@ function bin() {
       // otherwise, we simply remove the last threshold. Note that we don’t
       // coerce values or the domain to numbers, and thus must be careful to
       // compare order (>=) rather than strict equality (===)!
-      if (tz[tz.length - 1] >= x1) {
+      if (tz.at(-1) >= x1) {
         if (max >= x1 && domain === _extent.default) {
           const step = (0, _ticks.tickIncrement)(x0, x1, tn);
           if (isFinite(step)) {
