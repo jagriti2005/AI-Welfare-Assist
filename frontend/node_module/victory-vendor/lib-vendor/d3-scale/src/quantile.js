@@ -23,7 +23,7 @@ function quantile() {
   }
   scale.invertExtent = function (y) {
     var i = range.indexOf(y);
-    return i < 0 ? [NaN, NaN] : [i > 0 ? thresholds[i - 1] : domain[0], i < thresholds.length ? thresholds[i] : domain[domain.length - 1]];
+    return i < 0 ? [NaN, NaN] : [i > 0 ? thresholds[i - 1] : domain[0], i < thresholds.length ? thresholds[i] : domain.at(-1)];
   };
   scale.domain = function (_) {
     if (!arguments.length) return domain.slice();
