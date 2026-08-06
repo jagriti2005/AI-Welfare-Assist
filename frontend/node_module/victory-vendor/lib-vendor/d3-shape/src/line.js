@@ -23,7 +23,7 @@ function _default(x, y) {
       d,
       defined0 = false,
       buffer;
-    if (context == null) output = curve(buffer = (0, _index.path)());
+    if (context === null) output = curve(buffer = (0, _index.path)());
     for (i = 0; i <= n; ++i) {
       if (!(i < n && defined(d = data[i], i, data)) === defined0) {
         if (defined0 = !defined0) output.lineStart();else output.lineEnd();
