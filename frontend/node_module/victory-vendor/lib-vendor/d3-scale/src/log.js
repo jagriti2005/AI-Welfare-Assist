@@ -60,7 +60,7 @@ function loggish(transform) {
   scale.ticks = count => {
     const d = domain();
     let u = d[0];
-    let v = d[d.length - 1];
+    let v = d.at(-1);
     const r = v < u;
     if (r) [u, v] = [v, u];
     let i = logs(u);
