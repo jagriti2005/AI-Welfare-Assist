@@ -43,7 +43,7 @@ function Symbol(type, size) {
     return arguments.length ? (size = typeof _ === "function" ? _ : (0, _constant.default)(+_), symbol) : size;
   };
   symbol.context = function (_) {
-    return arguments.length ? (context = _ == null ? null : _, symbol) : context;
+    return arguments.length ? (context = _ === null ? null : _, symbol) : context;
   };
   return symbol;
 }
