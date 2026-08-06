@@ -67,7 +67,7 @@ function loggish(transform) {
     let j = logs(v);
     let k;
     let t;
-    const n = count == null ? 10 : +count;
+    const n = count === null ? 10 : +count;
     let z = [];
     if (!(base % 1) && j - i < n) {
       i = Math.floor(i), j = Math.ceil(j);
