@@ -31,7 +31,7 @@ function link(curve) {
     const argv = _array.slice.call(arguments);
     const s = source.apply(this, argv);
     const t = target.apply(this, argv);
-    if (context == null) output = curve(buffer = (0, _index.path)());
+    if (context === null) output = curve(buffer = (0, _index.path)());
     output.lineStart();
     argv[0] = s, output.point(+x.apply(this, argv), +y.apply(this, argv));
     argv[0] = t, output.point(+x.apply(this, argv), +y.apply(this, argv));
