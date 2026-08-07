@@ -30,7 +30,7 @@ function _default(x0, y0, y1) {
       buffer,
       x0z = new Array(n),
       y0z = new Array(n);
-    if (context == null) output = curve(buffer = (0, _index.path)());
+    if (context === null) output = curve(buffer = (0, _index.path)());
     for (i = 0; i <= n; ++i) {
       if (!(i < n && defined(d = data[i], i, data)) === defined0) {
         if (defined0 = !defined0) {
