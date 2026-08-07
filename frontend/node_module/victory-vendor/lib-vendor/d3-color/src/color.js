@@ -235,7 +235,7 @@ function rgbConvert(o) {
   return new Rgb(o.r, o.g, o.b, o.opacity);
 }
 function rgb(r, g, b, opacity) {
-  return arguments.length === 1 ? rgbConvert(r) : new Rgb(r, g, b, opacity == null ? 1 : opacity);
+  return arguments.length === 1 ? rgbConvert(r) : new Rgb(r, g, b, opacity === null ? 1 : opacity);
 }
 function Rgb(r, g, b, opacity) {
   this.r = +r;
