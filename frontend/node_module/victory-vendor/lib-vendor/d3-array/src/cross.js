@@ -17,7 +17,7 @@ function reducer(reduce) {
   return values => reduce(...values);
 }
 function cross(...values) {
-  const reduce = typeof values[values.length - 1] === "function" && reducer(values.pop());
+  const reduce = typeof values.at(-1) === "function" && reducer(values.pop());
   values = values.map(arrayify);
   const lengths = values.map(length);
   const j = values.length - 1;
