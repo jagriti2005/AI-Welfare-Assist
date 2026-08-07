@@ -10,7 +10,7 @@ function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { de
 function identity(domain) {
   var unknown;
   function scale(x) {
-    return x == null || isNaN(x = +x) ? unknown : x;
+    return x == null || Number.isNaN(x = +x) ? unknown : x;
   }
   scale.invert = scale;
   scale.domain = scale.range = function (_) {
