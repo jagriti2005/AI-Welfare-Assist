@@ -33,7 +33,7 @@ function cubehelixConvert(o) {
   return new Cubehelix(h < 0 ? h + 360 : h, s, l, o.opacity);
 }
 function cubehelix(h, s, l, opacity) {
-  return arguments.length === 1 ? cubehelixConvert(h) : new Cubehelix(h, s, l, opacity == null ? 1 : opacity);
+  return arguments.length === 1 ? cubehelixConvert(h) : new Cubehelix(h, s, l, opacity === null ? 1 : opacity);
 }
 function Cubehelix(h, s, l, opacity) {
   this.h = +h;
