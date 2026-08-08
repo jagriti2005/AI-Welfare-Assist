@@ -40,7 +40,7 @@ function labConvert(o) {
   return new Lab(116 * y - 16, 500 * (x - y), 200 * (y - z), o.opacity);
 }
 function gray(l, opacity) {
-  return new Lab(l, 0, 0, opacity == null ? 1 : opacity);
+  return new Lab(l, 0, 0, opacity === null ? 1 : opacity);
 }
 function lab(l, a, b, opacity) {
   return arguments.length === 1 ? labConvert(l) : new Lab(l, a, b, opacity == null ? 1 : opacity);
