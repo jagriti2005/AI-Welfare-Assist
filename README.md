@@ -492,3 +492,7 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 *Built with ❤️ to connect citizens with welfare they deserve.*
 
 </div>
+
+## Code of Conduct
+
+See [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
